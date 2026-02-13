@@ -139,3 +139,4 @@ AUTH_USER_MODEL = 'users.MyUser'
 # Login Settings
 LOGIN_URL = 'user_app:login'
 LOGIN_REDIRECT_URL = 'user_app:home'
+LOGOUT_REDIRECT_URL = 'user_app:login'
